@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CALCULADORA-0</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body class="bg-green-200">
+
+  <div class="flex justify-center items-center mt-20"><img src="./images/1_logo.svg"></div>
+
+  <section class="bg-white rounded-3xl shadow-xl p-8 max-w-3xl mx-auto grid md:grid-cols-2 gap-10 mt-15 ">
+   
+    <!--CARD derecha-->
+    <div class="rounded-xl w-70 right-10 gap-6">
+      <!-- Bill -->
+      <div class="relative w-full">
+
+        <label class="block text-sm font-semibold mb-2">Bill</label>
+        <div class="relative">
+          <img src="./images/icon-dollar.svg"
+            class="justify-center absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 opacity-60">
+
+          <input type="" placeholder="0" class="w-full bg-slate-100 p-3 rounded-lg text-right font-bold outline-none focus:ring-2
+                  focus:ring-teal-400" />
+        </div>
+      </div>
+
+      <!-- Select Tip %-->
+      <div>
+        <p class="text-sm font-semibold mb-3">Select Tip %</p>
+
+        <div class="grid grid-cols-3 gap-2">
+          <button class="bg-teal-900 text-white p-3 rounded-lg">5%</button>
+          <button class="bg-teal-900 text-white p-3 rounded-lg">10%</button>
+          <button class="bg-teal-900 text-white p-3 rounded-lg">15%</button>
+          <button class="bg-teal-900 text-white p-3 rounded-lg">25%</button>
+          <button class="bg-teal-900 text-white p-3 rounded-lg">50%</button>
+
+          <input type="" placeholder="Custom" class="bg-slate-100 p-3 rounded-lg text-center font-bold " />
+        </div>
+      </div>
+
+      <!-- People -->
+      <div class="relative w-full gap-8">
+        <label class="block text-sm font-semibold mb-2">Number of People</label>
+
+        <div class="relative">
+          <img src="./images/icon-person.svg"
+            class="justify-center absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 opacity-60">
+
+          <input type="" placeholder="0"
+            class="w-full bg-slate-100 p-3 rounded-lg text-right font-bold outline-none focus:ring-2 focus:ring-red-400" />
+        </div>
+
+      </div>
+
+    </div>
+
+    <!--CARD IZQUIERDA-->
+    <div class=" right-10 top-75 bg-teal-900 ackdrop-blur p-4 rounded-xl w-70 text-left">
+
+      <div class="space-y-10">
+
+        <div class="flex justify-between items-center">
+          <div>
+            <p class="text-sm">Tip Amount</p>
+            <span class="text-xs opacity-60">/ person</span>
+          </div>
+          <p class="text-3xl font-bold text-teal-300">$0.00</p>
+        </div>
+
+        <div class="flex justify-between items-center">
+          <div>
+            <p class="text-sm">Total</p>
+            <span class="text-xs opacity-60">/ person</span>
+          </div>
+          <p class="text-3xl font-bold text-teal-300">$0.00</p>
+        </div>
+
+        <div>
+          <button class=" mt-20 relative bottom-6 text-xs  
+       bg-teal-400 text-black px-20 py-3 rounded-lg font-bold mx-auto block mt-
+        hover:scale-111
+          transition">
+            RESET
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
